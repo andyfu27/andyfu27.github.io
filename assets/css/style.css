@@ -135,6 +135,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .prose > p, .prose > ul, .prose > ol, .prose > blockquote, .prose > h2, .prose > h3 { max-width: 70ch; }
 .prose h2 { font-size: 24px; margin-top: 2.2em; }
 .prose h3 { font-size: 19px; margin-top: 1.8em; }
+.prose h4 { font-size: 17px; margin-top: 1.6em; }
 .prose h2:first-child { margin-top: 0; }
 .prose ul, .prose ol { padding-left: 1.3em; }
 .prose ul { list-style: disc; }

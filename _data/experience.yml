@@ -9,7 +9,7 @@
   org: AXIS Lab, Washington University in St. Louis
   where: St. Louis, MO
   period: Sep 2025 – Present
-  note: 13.56 MHz wireless power transfer homecage for optogenetic implants, designed in Ansys HFSS.
+  note: 13.56 MHz wireless power homecage for optogenetic implants. HFSS design, MATLAB coupling and tolerance analysis, and prototype measurement on a VNA.
 
 - role: Software Engineering Intern
   org: AllPaid Inc.
