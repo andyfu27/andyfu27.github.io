@@ -23,7 +23,7 @@ links:
   - label: Phase 1 report (PDF)
     url: /assets/projects/wpt-homecage/report.pdf
 highlights:
-  - value: 45 → 4
+  - value: 41 → 4.3
     label: Strongest-to-weakest coupling at 45° head tilt, transmit coil alone vs with two rings
   - value: 0.7 dB
     label: Phase 1 coupling variation over 30–70 mm head height, vs 11.7 dB with one ring
@@ -40,7 +40,7 @@ Wireless optogenetic implants let neuroscientists stimulate the brain of a mouse
 The project has run in two phases:
 
 - **Phase 1 (Sep 2025 – spring 2026), simulation.** I validated my HFSS method on a published cage, then compared six resonator designs for a 100 mm-diameter cylinder.
-- **Phase 2 (Fall 2026), toward a real cage.** The cage grew to 20 cm, graduate student Nathaniel Bowman began building it, and my work moved to head tilt, analytic models, build tolerances and prototype measurement.
+- **Phase 2 (Fall 2026), toward a real cage.** The cage grew to 20 cm, and my work expanded to head tilt analysis, analytical modeling, manufacturing tolerances, physical cage construction, and prototype characterization.
 
 ## Phase 1: Simulation
 
@@ -119,7 +119,7 @@ Phase 2 took on most of this list.
 
 ### What changed
 
-- **A bigger cage, and a team.** Prof. Fan set the cage at 20 cm diameter. Nathaniel Bowman, a graduate student in the lab, is building the physical cage, and Krishna is building the headstage electronics (laser, photodetector and processing) that the system has to power. My part is the wireless power design and its analysis.
+- **A bigger cage, and a team.** Prof. Fan set the cage diameter at 20 cm. Nathaniel Bowman, a graduate student in the lab, is responsible for power delivery, while Krishna is developing the headstage electronics (laser, photodetector, and processing). I am responsible for the resonator design, electromagnetic simulation, coupling and tolerance analysis, physical cage construction, and prototype characterization.
 - **The transmit coil moved to head height.** Phase 1 put the transmit coil at the floor. A floor coil alone gave about 25× variation in coupling across the cage even with the head level, so the 2-turn transmit coil now sits at about 40 mm, near the mouse's head.
 - **A new metric.** Phase 1 compared designs by |S21| in dB, which depends on the ports and matching. In Phase 2 I switched to the standard coupling factor k, the property of the coil geometry used in the literature, and mapped it over every head position *and* tilt the mouse can take. The design figure is the ratio of the strongest to the weakest coupling in that region; the team's target is 5 or less.
 
